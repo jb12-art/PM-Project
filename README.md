@@ -1,4 +1,4 @@
-# (Portfolio task) PM-Project
+# PM-Project
 
 This is the second coding project and it's about learning HTML & CSS.
 
