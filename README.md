@@ -1,6 +1,6 @@
 # PM-Project
 
-This is the second coding project and it's about learning HTML & CSS.
+This project it about learning HTML & CSS.
 
 ## Description
 
