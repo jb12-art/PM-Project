@@ -1,5 +1,5 @@
 <!-- Index/Home - page 1 -->
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -12,13 +12,19 @@
     <link rel="icon" type="image/x-icon" href="images/favicon-32x32.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Global styling -->
     <link rel="stylesheet" href="./css/styles.css" />
+    <!-- Home page styling -->
+    <link rel="stylesheet" href="./css/index.css" />
+
     <!-- my link from font awesome -->
     <script
       src="https://kit.fontawesome.com/f96e83bcf8.js"
       crossorigin="anonymous"
     ></script>
   </head>
+
   <body>
     <!-- page-wrapper -->
     <div class="page-wrapper">
@@ -39,6 +45,7 @@
             />
           </a>
         </div>
+
         <!-- mobile navigation hamburger menu -->
         <input type="checkbox" id="menu-checkbox" />
         <label for="menu-checkbox" class="hamburger-icon"
@@ -46,22 +53,25 @@
             ><i class="mobile-nav-icon">hamburger icon</i></i
           ></label
         >
+
         <!-- desktop navigation menu -->
         <nav>
           <!-- current -->
-          <a href="index.html" aria-label="link to home" class="current"
+          <a href="./index.html" aria-label="link to home" class="current"
             >Home</a
           >
           <a
-            href="exhibition-spaces.html"
+            href="./exhibition-spaces.html"
             aria-label="link to exhibition spaces"
             >Exhibiton spaces</a
           >
-          <a href="get-involved.html" aria-label="link to get involved"
+          <a href="./get-involved.html" aria-label="link to get involved"
             >Get involved</a
           >
-          <a href="about-us.html" aria-label="link to about us">About us</a>
-          <a href="contact.html" aria-label="link to contact us">Contact us</a>
+          <a href="./about-us.html" aria-label="link to about us">About us</a>
+          <a href="./contact.html" aria-label="link to contact us"
+            >Contact us</a
+          >
         </nav>
       </header>
       <!-- id=main - connected to header 'skip link' for accessibility -->

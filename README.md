@@ -19,16 +19,21 @@ Museum website that caters to families with young children. The project has much
 
 ## Installing
 
-1. Clone repo:
+1. Clone the repository:
 
-- https://github.com/jb12-art/PM-Project.git
+- git clone https://github.com/jb12-art/PM-Project.git
 
-2. Install the dependencies:
+2. Navigate to the project folder:
 
-- npm install
+- cd PM-Project
 
 ## Running
 
-To run the app, run the following commands:
+This project uses plain HTML and CSS, so no additional dependencies or installation are required.
 
-- npm run start
+To view the website:
+
+1. Open the project folder.
+2. Open index.html in your web browser.
+
+You can also use Live Server extrension in Visual Studio Code to run the website locally.

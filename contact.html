@@ -1,5 +1,5 @@
 <!-- Contact - page 5 -->
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -12,7 +12,11 @@
     <link rel="icon" type="image/x-icon" href="images/favicon-32x32.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Global styling -->
     <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/contact.css" />
+
     <!-- my link from font awesome -->
     <script
       src="https://kit.fontawesome.com/f96e83bcf8.js"
@@ -133,6 +137,7 @@
               required
               aria-required="true"
             />
+
             <!-- Email -->
             <label for="email">Email</label>
             <input
@@ -143,16 +148,18 @@
               required
               aria-required="true"
             />
+
             <!-- Message -->
             <label for="message">Message</label>
-            <input
+            <textarea
               class="form-message"
               type="text"
               name="message"
               id="message"
               required
               aria-required="true"
-            />
+            ></textarea>
+
             <!-- Submit -->
             <input
               class="submit-button"
@@ -160,6 +167,7 @@
               value="submit"
               aria-label="submit button to send your message"
             />
+
             <p class="submit-text">
               The page will refresh after 'Submit' button is clicked
             </p>
