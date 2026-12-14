@@ -3,6 +3,7 @@
 .section-title {
   display: flex;
   justify-content: center;
+  padding: 2px;
 }
 
 .divider-line {
@@ -28,7 +29,7 @@
 /* form */
 .form-div form {
   margin: auto;
-  padding: 0;
+  padding: 2px 2px;
   width: 100%;
 }
 
